@@ -2,7 +2,7 @@
 
 A free Windows desktop download manager by **Aashir Sheraz**, built with Electron, React and TypeScript.
 
-[Visit the website](https://simplyaashir.github.io/download-manager/) · [Download Windows setup](https://github.com/simplyAashir/download-manager/releases/download/v1.0.3/DownloadManager-Setup-1.0.3-x64.exe)
+[Visit the website](https://simplyaashir.github.io/download-manager/) · [Download Windows setup](https://github.com/simplyAashir/download-manager/releases/download/v1.0.4/DownloadManager-Setup-1.0.4-x64.exe)
 
 ## What we built
 
